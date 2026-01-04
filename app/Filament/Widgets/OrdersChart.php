@@ -22,8 +22,8 @@ class OrdersChart extends ChartWidget
                 [
                     'label' => 'Pesanan Masuk',
                     'data' => [2, 5, 3, 10, 8, 12, 15], // Data dummy ceritanya order seminggu ini
-                    'backgroundColor' => '#db2777', // Warna Pink
-                    'borderColor' => '#db2777',
+                    'backgroundColor' => 'hsla(231, 83%, 55%, 1.00)', // Warna Pink
+                    'borderColor' => '#4432ebff',
                 ],
             ],
             'labels' => ['Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab', 'Min'],
